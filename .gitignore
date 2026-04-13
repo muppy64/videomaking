@@ -1,0 +1,17 @@
+# Environment Variables
+.env
+.idea/
+.vscode/
+
+# Python caching
+__pycache__/
+*.py[cod]
+
+# Generated output & drafts (Do not push heavy videos to GitHub)
+drafts/
+assets/
+scratch/
+final_output.mp4
+current_video_metadata.json
+*.json
+!draft_content.json
